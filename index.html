@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101112">
+  <title>Dropfall — A Blender short</title>
+  <meta name="description" content="Windfall R10 sweeps into Pumping Station 07. Then the bagpipes start. Watch the animated short in 81 seconds.">
+  <meta property="og:title" content="Dropfall">
+  <meta property="og:description" content="Windfall R10 sweeps into Pumping Station 07. Then the bagpipes start. An 81-second Blender short.">
+  <meta property="og:type" content="video.movie">
+  <meta property="og:url" content="https://karmiphuc.github.io/dropfall-film/">
+  <meta property="og:image" content="https://karmiphuc.github.io/dropfall-film/poster.jpg">
+  <meta property="og:image:alt" content="A weathered titan with a raised claymore at Pumping Station 07">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://karmiphuc.github.io/dropfall-film/">
+  <style>
+    * {box-sizing:border-box}
+    body {
+      margin:0; min-height:100vh; min-height:100svh; display:grid; place-items:center;
+      background:#101112; color:#faf6ed;
+      font:normal 1rem/1.5 system-ui,sans-serif;
+    }
+    main {width:min(94vw, 1480px, max(72vw, calc((100svh - 12rem) * 2.34))); padding:1.6rem 0}
+    header,footer,h1,a,.play {display:flex; gap:1em; align-items:center}
+    header,footer {justify-content:space-between}
+    header {margin-bottom:1.4rem}
+    h1 {margin:0; gap:.58em; font:900 clamp(1.2rem,3.2vw,2.75rem)/1 Arial,sans-serif; letter-spacing:.17em}
+    h1 svg {width:.96em; height:1.15em}
+    a {font-size:.9rem; font-weight:600; color:inherit; text-decoration:none; gap:.6em; padding:.55em 0}
+    a:hover {color:#ffc072}
+    a svg {width:1.22em; height:1.22em}
+    .stage {position:relative; aspect-ratio:96/41; background:black; box-shadow:0 1.3rem 3rem #0005}
+    video {display:block; width:100%; height:100%}
+    button {
+      position:absolute; inset:0; border:0; padding:0; width:100%;
+      color:#111; background:linear-gradient(transparent 60%, #05060670);
+      cursor:pointer; font:inherit; font-weight:680;
+    }
+    .play {
+      position:absolute; left:3%; bottom:7%; padding:.8em 1.24em;
+      gap:.65em; border-radius:3px; background:#fffaf0;
+    }
+    button:hover .play {background:#ffbd6a}
+    button:focus-visible,a:focus-visible {outline:3px solid #ffbd6a; outline-offset:4px}
+    footer {color:#c0bdb7; margin-top:1.4rem; font-size:.95rem}
+    p {margin:0}
+    .meta {color:#f2ba76; font:600 .78rem/1.45 ui-monospace,monospace; letter-spacing:.13em; text-transform:uppercase; white-space:nowrap}
+    @media (max-width:740px) {
+      main {width:100%; padding:1em 0}
+      header,footer {margin-inline:5vw}
+      footer {flex-direction:column; align-items:start; gap:.7em}
+      .play {left:5vw; bottom:10%; font-size:.86rem}
+      a {font-size:.8rem}
+      a span {display:none}
+    }
+    @media (orientation:landscape) and (max-height:520px) {
+      main {width:min(100vw,234svh); padding:0}
+      header,footer {display:none}
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>
+        <svg viewBox="0 0 40 46" fill="currentColor" aria-hidden="true">
+          <path d="M1 1l19 10L39 1v7L20 18 1 8zM1 25l19 10 19-10v7L20 42 1 32z"/>
+          <path fill="#efaa54" d="M1 13l19 10 19-10v7L20 30 1 20z"/>
+        </svg> DROPFALL
+      </h1>
+      <a href="https://github.com/karmiphuc/dropfall-film/releases/download/afterglow/Dropfall-Windfall.mp4" aria-label="Download the original 175 MB MP4">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 15v6h18v-6"/></svg>
+        Download<span>MP4 · 175 MB</span>
+      </a>
+    </header>
+    <div class="stage">
+      <video aria-label="Dropfall" controls playsinline preload="none" poster="poster.jpg" src="dropfall.mp4"></video>
+      <button type="button" hidden aria-label="Play Dropfall">
+        <span class="play"><svg width="13" height="15" viewBox="0 0 13 15" fill="currentColor" aria-hidden="true"><path d="M1 1v13l11-6.5z"/></svg>Play film</span>
+      </button>
+    </div>
+    <footer>
+      <p>Windfall R10 sweeps into Pumping Station 07. Then the bagpipes start.</p>
+      <p class="meta">A Blender short &nbsp; / &nbsp; 01:21</p>
+    </footer>
+  </main>
+  <script>
+    const film = document.querySelector('video');
+    const button = document.querySelector('button');
+    film.controls = false;
+    button.hidden = false;
+    button.addEventListener('click', () => {
+      film.controls = true;
+      button.hidden = true;
+      film.focus({preventScroll:true});
+      film.play().catch(() => { film.controls = true; });
+    });
+  </script>
+</body>
+</html>
