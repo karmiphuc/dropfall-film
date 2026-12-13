@@ -1,9 +1,9 @@
-# Dropfall
+# Dropfall Faultline
 
-[![Watch Dropfall](poster.jpg)](https://karmiphuc.github.io/dropfall-film/)
+[![Watch Dropfall Faultline](poster.jpg?v=faultline)](https://karmiphuc.github.io/dropfall-film/)
 
-**[Watch the film](https://karmiphuc.github.io/dropfall-film/)** · [Download the original MP4](https://github.com/karmiphuc/dropfall-film/releases/download/afterglow/Dropfall-Windfall.mp4)
+**[Watch the film](https://karmiphuc.github.io/dropfall-film/)** · [Download the full-quality MP4 (444 MB)](https://github.com/karmiphuc/dropfall-film/releases/download/faultline/Dropfall-Faultline.mp4)
 
-Windfall R10 sweeps into Pumping Station 07. Then the bagpipes start.
+Windfall R10 sweeps low over Pumping Station 07. Then the bagpipes start.
 
-An 81-second animated short made in Blender. The player streams a smaller copy. The original download is 1920 × 820 at 24 fps with stereo sound.
+A 78-second animated short. The player streams a 1920 × 820 copy. The full-quality download is 3840 × 1640 at 24 fps with stereo sound.
